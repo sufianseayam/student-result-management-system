@@ -1,0 +1,227 @@
+/* ===================================================
+   ResultPortal — Premium Design System
+   =================================================== */
+
+/* ---------- Glass Effect ---------- */
+.glass {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+/* ---------- Premium Card ---------- */
+.premium-card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 24px rgba(100, 116, 139, 0.08), 0 1px 3px rgba(0,0,0,0.04);
+    border: 1px solid #f1f5f9;
+    padding: 1.5rem;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.premium-card:hover {
+    box-shadow: 0 12px 40px rgba(100, 116, 139, 0.15), 0 2px 6px rgba(0,0,0,0.06);
+    transform: translateY(-2px);
+}
+
+/* ---------- Premium Button ---------- */
+.btn-premium {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+}
+.btn-premium:hover {
+    transform: scale(1.03);
+}
+.btn-premium:active {
+    transform: scale(0.97);
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(24px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes pulse-glow {
+    0%, 100% { opacity: 0.25; }
+    50%      { opacity: 0.45; }
+}
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-8px); }
+}
+
+.animate-fade-up    { animation: fadeInUp 0.7s ease-out both; }
+.animate-fade-right { animation: fadeInRight 0.7s ease-out both; }
+.animate-delay-1    { animation-delay: 0.15s; }
+.animate-delay-2    { animation-delay: 0.30s; }
+.animate-delay-3    { animation-delay: 0.45s; }
+.animate-float      { animation: float 6s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 4s ease-in-out infinite; }
+
+/* ---------- Login Card Overrides ---------- */
+.login-card {
+    background: #fff;
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 40px rgba(99, 102, 241, 0.08), 0 2px 8px rgba(0,0,0,0.04);
+    border: 1px solid #e2e8f0;
+    padding: 2.5rem;
+}
+.login-card .form-control {
+    border-radius: 0.75rem;
+    padding: 0.85rem 1rem;
+    border: 1.5px solid #e2e8f0;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+}
+.login-card .form-control:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+.login-btn {
+    background: linear-gradient(135deg, #6366f1 0%, #818cf8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.9rem;
+    font-weight: 700;
+    font-size: 1rem;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+}
+.login-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.45);
+}
+
+/* ---------- Stat Cards ---------- */
+.stat-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+.stat-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    border-radius: 4px 0 0 4px;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+.stat-card.indigo::before  { background: linear-gradient(180deg, #6366f1, #818cf8); }
+.stat-card.emerald::before { background: linear-gradient(180deg, #10b981, #34d399); }
+.stat-card.rose::before    { background: linear-gradient(180deg, #f43f5e, #fb7185); }
+
+/* ---------- Quick Link ---------- */
+.quick-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    background: #f8fafc;
+    border-radius: 0.75rem;
+    border: 1px solid #f1f5f9;
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    transition: all 0.25s;
+}
+.quick-link:hover {
+    background: #eef2ff;
+    border-color: #c7d2fe;
+    color: #4f46e5;
+}
+.quick-link:hover .arrow {
+    transform: translateX(4px);
+    color: #6366f1;
+}
+.quick-link .arrow {
+    transition: all 0.25s;
+    color: #94a3b8;
+}
+
+/* ---------- Feature Card ---------- */
+.feature-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(99, 102, 241, 0.12);
+    border-color: #c7d2fe;
+}
+.feature-icon {
+    width: 3.5rem; height: 3.5rem;
+    border-radius: 0.875rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s;
+    margin-bottom: 1.25rem;
+}
+.feature-card:hover .feature-icon.indigo  { background: #6366f1 !important; color: #fff !important; }
+.feature-card:hover .feature-icon.purple  { background: #a855f7 !important; color: #fff !important; }
+.feature-card:hover .feature-icon.emerald { background: #10b981 !important; color: #fff !important; }
+
+/* ---------- Hero Glow ---------- */
+.hero-glow {
+    position: absolute;
+    inset: -4px;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    border-radius: 1.5rem;
+    filter: blur(24px);
+    opacity: 0.2;
+    transition: opacity 1s;
+    z-index: -1;
+}
+.hero-image-wrap:hover .hero-glow {
+    opacity: 0.4;
+}
+
+/* ---------- Utility Banner ---------- */
+.utility-banner {
+    background: linear-gradient(135deg, #6366f1 0%, #7c3aed 100%);
+    border-radius: 1rem;
+    padding: 2rem;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+.utility-banner::after {
+    content: '';
+    position: absolute;
+    right: -2rem; top: -2rem;
+    width: 8rem; height: 8rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    filter: blur(40px);
+    transition: transform 0.7s;
+}
+.utility-banner:hover::after {
+    transform: scale(2);
+}
